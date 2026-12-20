@@ -1,0 +1,1 @@
+window.WAVES_FILE={};
